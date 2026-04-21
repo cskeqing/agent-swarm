@@ -1,0 +1,8 @@
+{
+  "repo": "cskeqing/database-harness",
+  "workspace": "./workspace",
+  "workers": ["worker-1", "worker-2", "worker-3"],
+  "poll_interval": 60,
+  "task_label": "agent-task",
+  "auto_close_issues": true
+}
